@@ -1,0 +1,26 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 8000,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "Practice",
+            "database": "analysis",
+            "username": "postgres"
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 8000,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "Car",
+            "database": "car",
+            "username": "postgres"
+        }
+    ]
+}
